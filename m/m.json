@@ -1,5 +1,5 @@
 {
-  "spider": "https://gitee.com/xhuban/getjar/raw/master/jar/custom_spider_cat.jar;md5;85c7c57a5a3bffc7888a0c8424780a6b",
+  "spider": "https://gitee.com/xhuban/getjar/raw/master/jar/custom_spider_cat.jar",
   "logo": "https://file.icve.com.cn/file_doc/945/35/EC508FBD046D33EC4832BB76B63B6C94.gif",
   "wallpaper": "http://127.0.0.1:9978/proxy?do=AowuWapper&mode=2",
   "sites": [
@@ -16,6 +16,13 @@
         "type": "rect",
         "ratio": 1.618
       }
+    },
+	   {
+      "key": "js_腾讯视频",
+      "name": "💝分享企鹅",
+      "type": 3,
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/maoystv/api/refs/heads/main/JS/drpy2.min.js",
+      "ext": "https://gh-proxy.org/https://github.com/maoystv/6/raw/main/PY/qq.js"
     },
     {
       "key": "fgd",
@@ -85,30 +92,114 @@
             "api": "http://119.29.74.55:2200//py/欧歌免登录夸克.py"
         },
     {
-      "key": "qq",
-      "name": "主·QQ4K",
-      "playerType": 2,
+      "key": "移动",
+      "name": "💡移动｜影视",
       "type": 3,
-      "api": "https://aaa.69mini.com/store/drpy_libs/drpy2.min.js",
-      "ext": "https://app.69mini.com/js/qq.js"
-    },
-    {
-      "key": "mg",
-      "name": "🔥茫茫|4K②",
-      "type": 3,
-      "api": "https://aaa.69mini.com/store/drpy_libs/drpy2.min.js",
-      "ext": "https://app.69mini.com/js/mg.js"
-    },
-    {
-      "key": "无意哔哩",
-      "name": "哔哩┃无意",
-      "type": 3,
-      "api": "https://yc.wya6.cn/zhwj/js/drpy2.min.js",
+      "api": "csp_Yidong4K",
+      "jar":"https://gitee.com/mtmz/test/raw/master/m/jar/og260829.jar;md5;367b30616fb382b237c4b9105e41d5f2",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://yp.wya6.cn/nbwj/哔哩视频.js"
+      "timeout": 60
+    },
+	   {
+      "key": "橘汁视频.py",
+      "name": "💥橘汁视频💥",
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/maoystv/6/main/PY/橘汁.py",
+      "filterable": 1,
+      "quickSearch": 1,
+      "searchable": 1,
+      "type": 3
+    },
+	   {
+            "key": "布布",
+            "name": "💝分享布布",
+            "type": 3,
+            "api": "https://pan.szfx.top/down.php/254f42dd986cccf7bec7c7f069ef5346.py",
+            "style": {
+                "type": "rect",
+                "ratio": 1.33
+            },
+            "changeable": 1
+        },
+	   {
+      "key": "小苹果.py",
+      "name": "💥小苹果💥",
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/maoystv/6/main/PY/分享者小苹果.py",
+      "filterable": 1,
+      "quickSearch": 1,
+      "searchable": 1,
+      "type": 3
+    },
+	   {
+      "key": "华谊影视.py",
+      "name": "💝分享华谊",
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/qist/tvbox/master/py/%E5%8D%8E%E8%B0%8A%E5%BD%B1%E8%A7%86.py",
+      "filterable": 1,
+      "quickSearch": 1,
+      "searchable": 1,
+      "type": 3
+    },
+	   {
+            "key": "mnyy",
+            "name": "💝分享米诺",
+            "type": 3,
+            "api": "https://gh-proxy.org/https://raw.githubusercontent.com/maoystv/6/refs/heads/main/PY/分享者mino.py",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 0
+        },
+	   {"key": "蓝鹰",
+     "name": "💝分享蓝鹰",
+     "type": 3,
+     "api": "https://raw.giteeusercontent.com/monosodium-glutamate/wjwj/raw/master/lib/get.js",
+     "searchable": 1,
+     "changeable": 1,
+     "ext": {"host": "http://103.217.190.91:5566","key": "hagYExMdMkeWfemK","Iv": "hagYExMdMkeWfemK",  "init": "V122",
+                "api": 2,
+                "ua": "okhttp/3.10.0"}},
+
+                 {
+      "key": "小鹿",
+      "name": "💝分享巨鹿",
+      "type": 3,
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/maoystv/6/refs/heads/main/PY/分享者小鹿.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+	   {
+      "key": "hT.py",
+      "name": "💝分享河豚",
+      "type": 3,
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/maoystv/6/refs/heads/main/PY/河豚.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+     {
+            "key": "K看客",
+            "name": "💝分享看客",
+            "type": 3,
+            "api": "https://pan.szfx.top/down.php/5791f643190c0b70cea7eb7845256738.py"
+        },
+	   {"key":"spider_2097848346373787648","name":"💝分享热播","api":"https://banyeomni.780420.xyz:17777/api/tvbox/source/2097848346373787648?token=banye666","filterable":0,"searchable":1,"type":4},
+ {
+            "key": "kk4K",
+            "name": "💝分享大咖",
+            "type": 3,
+            "api": "https://gh-proxy.org/https://github.com/maoystv/6/raw/main/PY/分享咖咖.py",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 0
+        },
+	   {
+      "key": "咕噜",
+      "name": "💝分享咕噜",
+      "type": 3,
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/maoystv/6/main/PY/分享咕噜.py"
     }
+   
 	 
 
 
